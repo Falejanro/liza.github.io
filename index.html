@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta
+        name="description"
+        content="Un mensaje especial para Liza"
+    >
+
+    <title>Para Liza</title>
+
+    <!--
+        Hoja de estilos principal.
+        La primera ruta corresponde a la estructura actual del proyecto,
+        donde estilos.css está junto a index.html. La carpeta css queda
+        disponible como ruta de respaldo.
+    -->
+    <link
+        rel="stylesheet"
+        href="./estilos.css"
+        id="estilosPrincipal"
+    >
+
+    <link
+        rel="stylesheet"
+        href="./css/estilos.css"
+        id="estilosRespaldo"
+    >
+</head>
+
+<body>
+
+    <!-- Navegación lateral -->
+    <nav class="navegacion" aria-label="Navegación principal">
+        <a href="#inicio">
+            <span>01</span>
+            Inicio
+        </a>
+
+        <a href="#recuerdos">
+            <span>02</span>
+            Recuerdos
+        </a>
+
+        <a href="#momentos">
+            <span>03</span>
+            Momentos
+        </a>
+
+        <a href="#aprendizaje">
+            <span>04</span>
+            Aprendizaje
+        </a>
+
+        <a href="#detalles">
+            <span>05</span>
+            Detalles
+        </a>
+
+        <a href="#cierre">
+            <span>06</span>
+            Cierre
+        </a>
+    </nav>
+
+    <main>
+
+        <!-- Portada -->
+        <section id="inicio" class="portada">
+
+            <div class="portada__contenido">
+                <p class="portada__etiqueta">
+                    Un mensaje para ti
+                </p>
+
+                <h1>Para Liza</h1>
+
+                <p class="portada__introduccion">
+                    Hay algo que llevo tiempo queriendo decirte
+                    y creo que nunca supe expresarlo bien.
+                </p>
+
+                <p>
+                    No te escribo esto para convencerte de nada
+                    ni para cambiar lo que sientes. Solo quiero
+                    decirte algo que quizá debí demostrar mucho
+                    mejor cuando estábamos juntos.
+                </p>
+
+                <a href="#recuerdos" class="boton-leer">
+                    Leer despacio
+                </a>
+            </div>
+
+            <div class="portada__imagen">
+                <img
+                    src="imagenes/portada-flores.jpg"
+                    alt="Flores amarillas iluminadas por el atardecer"
+                >
+            </div>
+
+        </section>
+
+        <!-- Recuerdos -->
+        <section id="recuerdos" class="seccion seccion--recuerdos">
+
+            <div class="seccion__encabezado">
+                <span class="numero-seccion">01</span>
+
+                <div>
+                    <p class="seccion__etiqueta">Recuerdos</p>
+                    <h2>Las cosas que sí recuerdo</h2>
+
+                    <p>
+                        Presiona una imagen para descubrir
+                        lo que recuerdo de ti.
+                    </p>
+                </div>
+            </div>
+
+            <div class="texto-principal">
+                <p>
+                    Sé que alguna vez has sentido que realmente
+                    no llegué a conocerte, y entiendo por qué
+                    puedes sentirlo. Tal vez muchas veces mis
+                    acciones hicieron parecer eso.
+                </p>
+
+                <p>
+                    Pero la verdad es que sí te prestaba atención,
+                    incluso a esas pequeñas cosas que quizá nunca
+                    te dije que recordaba.
+                </p>
+            </div>
+
+            <div class="galeria-recuerdos">
+
+                <button
+                    class="tarjeta-recuerdo"
+                    type="button"
+                    data-titulo="23 de septiembre"
+                    data-texto="Sé la ilusión que siempre te hicieron tus flores amarillas cada 23 de septiembre. Era una de esas pequeñas cosas que debí tener mucho más presente."
+                    data-imagen="imagenes/flores-amarillas.jpg"
+                >
+                    <img
+                        src="imagenes/flores-amarillas.jpg"
+                        alt="Flores amarillas"
+                    >
+
+                    <span>23 de septiembre</span>
+                    <small>Ver recuerdo</small>
+                </button>
+
+                <button
+                    class="tarjeta-recuerdo"
+                    type="button"
+                    data-titulo="Maquillaje y ropa"
+                    data-texto="Sé que te gusta maquillarte, usar tus tops, comprar ropa y tomarte tu tiempo mirando las cosas hasta encontrar exactamente lo que quieres."
+                    data-imagen="imagenes/maquillaje-ropa.jpg"
+                >
+                    <img
+                        src="imagenes/maquillaje-ropa.jpg"
+                        alt="Maquillaje y ropa"
+                    >
+
+                    <span>Maquillaje y ropa</span>
+                    <small>Ver recuerdo</small>
+                </button>
+
+                <button
+                    class="tarjeta-recuerdo"
+                    type="button"
+                    data-titulo="Tus comidas favoritas"
+                    data-texto="Recuerdo que te gusta el tipakay con su caldito, el combinado, el ceviche, el seco, la papa con miga, las alitas y tu pizza con piña. Y, obviamente, tu Inca Kola."
+                    data-imagen="imagenes/comidas.jpg"
+                >
+                    <img
+                        src="imagenes/comidas.jpg"
+                        alt="Comidas favoritas"
+                    >
+
+                    <span>Tus comidas favoritas</span>
+                    <small>Ver recuerdo</small>
+                </button>
+
+                <button
+                    class="tarjeta-recuerdo"
+                    type="button"
+                    data-titulo="Cheesecake y frappés"
+                    data-texto="También recuerdo cuánto te gustan el cheesecake de fresa y tus frappés. Son pequeños gustos tuyos que nunca olvidé."
+                    data-imagen="imagenes/postres.jpg"
+                >
+                    <img
+                        src="imagenes/postres.jpg"
+                        alt="Cheesecake de fresa y frappé"
+                    >
+
+                    <span>Cheesecake y frappés</span>
+                    <small>Ver recuerdo</small>
+                </button>
+
+                <button
+                    class="tarjeta-recuerdo"
+                    type="button"
+                    data-titulo="Halloween"
+                    data-texto="Sé que te gusta Halloween, experimentar cosas diferentes y disfrutar esos momentos de una manera muy tuya."
+                    data-imagen="imagenes/halloween.jpg"
+                >
+                    <img
+                        src="imagenes/halloween.jpg"
+                        alt="Decoración de Halloween"
+                    >
+
+                    <span>Halloween</span>
+                    <small>Ver recuerdo</small>
+                </button>
+
+                <button
+                    class="tarjeta-recuerdo"
+                    type="button"
+                    data-titulo="La música que disfrutas"
+                    data-texto="Recuerdo que te gusta escuchar BTS y también esas canciones antiguas de los años 2000 que disfrutas tanto."
+                    data-imagen="imagenes/musica.jpg"
+                >
+                    <img
+                        src="imagenes/musica.jpg"
+                        alt="Audífonos y música"
+                    >
+
+                    <span>Tu música</span>
+                    <small>Ver recuerdo</small>
+                </button>
+
+                <button
+                    class="tarjeta-recuerdo"
+                    type="button"
+                    data-titulo="Conocer nuevos lugares"
+                    data-texto="Sé que disfrutas conocer lugares nuevos y experimentar cosas diferentes. Incluso recuerdo algo tan sencillo como que prefieres el agua fría antes que la caliente."
+                    data-imagen="imagenes/lugares.jpg"
+                >
+                    <img
+                        src="imagenes/lugares.jpg"
+                        alt="Paisaje de un lugar nuevo"
+                    >
+
+                    <span>Nuevos lugares</span>
+                    <small>Ver recuerdo</small>
+                </button>
+
+            </div>
+
+        </section>
+
+        <!-- Momentos compartidos -->
+        <section id="momentos" class="seccion seccion--momentos">
+
+            <div class="seccion__encabezado">
+                <span class="numero-seccion">02</span>
+
+                <div>
+                    <p class="seccion__etiqueta">Nuestra historia</p>
+                    <h2>Momentos que guardo con cariño</h2>
+                </div>
+            </div>
+
+            <p class="texto-destacado">
+                Pero más que acordarme de lo que te gusta comer,
+                escuchar o comprar, recuerdo nuestras cosas.
+            </p>
+
+            <div class="galeria-momentos">
+
+                <button
+                    class="tarjeta-recuerdo"
+                    type="button"
+                    data-titulo="Momentos con Oliver"
+                    data-texto="Recuerdo cuando jugábamos los tres con Oliver y terminábamos riéndonos por cualquier tontería. Eran momentos sencillos, pero formaban parte de nuestra vida."
+                    data-imagen="imagenes/momentos-oliver.jpg"
+                >
+                    <img
+                        src="imagenes/momentos-oliver.jpg"
+                        alt="Un momento familiar junto a Oliver"
+                    >
+
+                    <span>Momentos con Oliver</span>
+                    <small>Ver recuerdo</small>
+                </button>
+
+                <button
+                    class="tarjeta-recuerdo"
+                    type="button"
+                    data-titulo="Cuidarte cuando estabas cansada"
+                    data-texto="Recuerdo cuando estábamos tranquilos en casa y te hacía masajes en los pies o en los hombros porque estabas cansada."
+                    data-imagen="imagenes/masajes.jpg"
+                >
+                    <img
+                        src="imagenes/masajes.jpg"
+                        alt="Toallas que representan un momento de descanso"
+                    >
+
+                    <span>Los masajes</span>
+                    <small>Ver recuerdo</small>
+                </button>
+
+                <button
+                    class="tarjeta-recuerdo"
+                    type="button"
+                    data-titulo="Nuestras conversaciones"
+                    data-texto="Recuerdo cuando te hacía piojitos y me contabas cómo había estado tu día, algo que te había molestado o simplemente cualquier cosa que querías compartir conmigo."
+                    data-imagen="imagenes/conversaciones.jpg"
+                >
+                    <img
+                        src="imagenes/conversaciones.jpg"
+                        alt="Dos tazas que representan una conversación tranquila"
+                    >
+
+                    <span>Nuestras conversaciones</span>
+                    <small>Ver recuerdo</small>
+                </button>
+
+            </div>
+
+        </section>
+
+        <!-- Aprendizaje -->
+        <section id="aprendizaje" class="seccion seccion--oscura">
+
+            <div class="seccion__encabezado">
+                <span class="numero-seccion">03</span>
+
+                <div>
+                    <p class="seccion__etiqueta">Lo que comprendí</p>
+                    <h2>Lo que ahora entiendo</h2>
+                </div>
+            </div>
+
+            <div class="carta">
+
+                <p>
+                    También aprendí a conocerte en tu forma de ser.
+                    Sé que cuando algo te importa quieres que salga
+                    bien. Sé que cuando estás molesta necesitas
+                    sentir que realmente te están escuchando y no
+                    que simplemente están esperando para responderte.
+                </p>
+
+                <p>
+                    Sé lo sonriente que puedes ser cuando estás
+                    tranquila y siendo tú misma.
+                </p>
+
+                <blockquote>
+                    No bastaba con saber todas esas cosas de ti.
+                    Tenía que hacerte sentir que las sabía.
+                </blockquote>
+
+                <p>
+                    Tenía que demostrarte que te escuchaba, que te
+                    observaba y que recordaba las cosas que te
+                    hacían ilusión.
+                </p>
+
+                <p>
+                    Y ahí reconozco que muchas veces me faltó.
+                    Me faltaron detalles. Me faltó sorprenderte.
+                    Me faltó demostrar con acciones cosas que quizá
+                    yo pensaba que simplemente se entendían porque
+                    estábamos juntos.
+                </p>
+
+                <p>
+                    Y de eso sí me arrepiento. No porque quiera
+                    quedarme viviendo en el pasado, sino porque ahora
+                    entiendo cosas que antes no entendía.
+                </p>
+
+            </div>
+
+        </section>
+
+        <!-- Pequeños detalles -->
+        <section id="detalles" class="seccion seccion--detalles">
+
+            <div class="seccion__encabezado">
+                <span class="numero-seccion">04</span>
+
+                <div>
+                    <p class="seccion__etiqueta">Sin esperar nada</p>
+                    <h2>Pequeños detalles</h2>
+                </div>
+            </div>
+
+            <div class="detalle-especial">
+
+                <img
+                    src="imagenes/pequeno-detalle.jpg"
+                    alt="Un pequeño detalle acompañado de una flor amarilla"
+                >
+
+                <div>
+                    <p>
+                        También estoy aprendiendo que decir
+                        “estoy cambiando” no significa mucho si después
+                        las acciones no acompañan esas palabras.
+                    </p>
+
+                    <p>
+                        Por eso prefiero que cualquier cambio que algún
+                        día puedas notar en mí sea porque tú misma lo
+                        viste y no porque yo intenté convencerte.
+                    </p>
+
+                    <p>
+                        Quizá, si algún día te sientes cómoda con ello,
+                        me gustaría poder sorprenderte de vez en cuando
+                        con algún pequeño detalle que sé que te gusta.
+                    </p>
+
+                    <p>
+                        No hablo de regalos grandes ni de intentar
+                        conseguir algo de ti. Mucho menos quiero que
+                        sientas que por recibir algo tienes que
+                        responderme de alguna manera.
+                    </p>
+
+                    <p>
+                        Y si no te sientes cómoda con eso, también lo
+                        voy a entender y respetar.
+                    </p>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Cierre -->
+        <section id="cierre" class="cierre">
+
+            <div class="cierre__contenido">
+                <p>
+                    Porque al final entendí algo bastante sencillo:
+                    conocer a alguien no es solamente saber qué comida
+                    le gusta, qué música escucha o qué cosas compra.
+                </p>
+
+                <p>
+                    También es hacerla sentir escuchada, recordada
+                    y valorada.
+                </p>
+
+                <blockquote>
+                    Quizá yo sí sabía muchas cosas de ti,
+                    pero no siempre supe hacerte sentir que las sabía.
+                </blockquote>
+
+                <p>Eso es lo que realmente quería decirte.</p>
+
+                <p class="firma">Con cariño, Fermin</p>
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Ventana de los recuerdos -->
+    <dialog id="modalRecuerdo" class="modal-recuerdo">
+
+        <button
+            id="cerrarModal"
+            class="modal-recuerdo__cerrar"
+            type="button"
+            aria-label="Cerrar recuerdo"
+        >
+            ×
+        </button>
+
+        <div class="modal-recuerdo__contenido">
+
+            <img
+                id="modalImagen"
+                src=""
+                alt=""
+            >
+
+            <div class="modal-recuerdo__texto">
+                <p class="modal-recuerdo__etiqueta">
+                    Un recuerdo
+                </p>
+
+                <h2 id="modalTitulo"></h2>
+
+                <p id="modalTexto"></p>
+
+                <button
+                    id="cerrarModalBoton"
+                    class="boton-cerrar"
+                    type="button"
+                >
+                    Cerrar
+                </button>
+            </div>
+
+        </div>
+
+    </dialog>
+
+    <!--
+        JavaScript de las tarjetas y de la ventana de recuerdos.
+        Primero se busca junto a index.html, de acuerdo con la estructura
+        actual. Si luego se crea la carpeta js, se usa como respaldo.
+    -->
+    <script
+        src="./app.js"
+        defer
+        onerror="this.onerror=null; this.src='./js/app.js';"
+    ></script>
+</body>
+</html>
